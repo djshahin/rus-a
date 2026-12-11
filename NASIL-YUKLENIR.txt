@@ -1,0 +1,27 @@
+RUSÇA ÖĞREN - KURULUM
+
+A) MAC'TE HEMEN DENEMEK İÇİN (internet gerekmez)
+   Zip'i aç, "index.html" dosyasına çift tıkla. Safari/Chrome'da açılır.
+   Not: Bu şekilde "çevrim dışı kurulum" değil, doğrudan dosyadan çalışır; yine de internetsiz çalışır.
+   Telefon için B bölümü gerekir.
+
+B) TELEFON + MAC'E KALICI KURULUM (GitHub Pages, ücretsiz)
+   1. github.com adresinde ücretsiz hesap aç (e-posta + kullanıcı adı + şifre).
+   2. Sağ üstte "+" > "New repository". Ad: rusca. "Public" seç. "Create repository".
+   3. Açılan sayfada "uploading an existing file" bağlantısına tıkla.
+   4. Zip'i aç. İçindeki TÜM dosyaları (klasörü değil, dosyaları) tarayıcıya sürükle bırak.
+   5. Alttaki "Commit changes" düğmesine bas.
+   6. Repository'de Settings > Pages > "Branch: main" ve "/ (root)" seç > Save.
+   7. 1-2 dakika sonra adresin hazır olur:
+        https://KULLANICIADIN.github.io/rusca/
+   8. iPhone: Safari'de bu adresi aç > Paylaş düğmesi > "Ana Ekrana Ekle".
+      Mac: Safari'de aç > Dosya > "Dock'a Ekle" (Safari 17+). Chrome'da adres çubuğundaki "Yükle" simgesi.
+   9. Her cihazda ilk açılışta İNTERNET AÇIK olsun. Sonra internetsiz de çalışır.
+
+C) RUSÇA SES (bir kez indirilir)
+   iPhone: Ayarlar > Erişilebilirlik > Okunan İçerik > Sesler > Rusça > Milena (gelişmiş olanı) > indir.
+   Mac: Sistem Ayarları > Erişilebilirlik > Okunan İçerik > Sistem Sesi > Sesleri Yönet > Rusça > Milena / Yuri.
+
+D) GÜNCELLEME
+   İçerik dosyalarını (data-*.js) değiştirip GitHub'a yüklersen, internet varken uygulama yeni
+   dosyaları kendisi alır. sw.js içindeki VERSION numarasını artırırsan eski kopyalar kesin silinir.
